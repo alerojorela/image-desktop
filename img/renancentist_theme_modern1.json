@@ -1,0 +1,834 @@
+{
+    "title": "Renaissance Study III",
+    "show_tooltip": true,
+    "toast_color": [
+        200,
+        50,
+        50
+    ],
+    "regions": [
+        {
+            "name": "Bust",
+            "polygon": [
+                [
+                    260,
+                    631
+                ],
+                [
+                    285,
+                    637
+                ],
+                [
+                    358,
+                    629
+                ],
+                [
+                    361,
+                    604
+                ],
+                [
+                    335,
+                    552
+                ],
+                [
+                    379,
+                    524
+                ],
+                [
+                    401,
+                    463
+                ],
+                [
+                    380,
+                    422
+                ],
+                [
+                    340,
+                    410
+                ],
+                [
+                    363,
+                    332
+                ],
+                [
+                    327,
+                    300
+                ],
+                [
+                    267,
+                    304
+                ],
+                [
+                    235,
+                    347
+                ],
+                [
+                    252,
+                    425
+                ],
+                [
+                    216,
+                    445
+                ],
+                [
+                    186,
+                    470
+                ],
+                [
+                    188,
+                    494
+                ],
+                [
+                    271,
+                    554
+                ],
+                [
+                    281,
+                    573
+                ],
+                [
+                    253,
+                    602
+                ]
+            ]
+        },
+        {
+            "name": "Cup",
+            "rect": [
+                945,
+                674,
+                1052,
+                781
+            ]
+        },
+        {
+            "name": "Orrery",
+            "rect": [
+                48,
+                385,
+                247,
+                617
+            ]
+        },
+        {
+            "name": "Small chest",
+            "polygon": [
+                [
+                    547,
+                    779
+                ],
+                [
+                    585,
+                    803
+                ],
+                [
+                    585,
+                    846
+                ],
+                [
+                    502,
+                    863
+                ],
+                [
+                    464,
+                    848
+                ],
+                [
+                    466,
+                    798
+                ]
+            ]
+        },
+        {
+            "name": "Screen",
+            "rect": [
+                553,
+                413,
+                911,
+                636
+            ]
+        },
+        {
+            "name": "Astrolabe",
+            "rect": [
+                354,
+                531,
+                452,
+                695
+            ]
+        },
+        {
+            "name": "Pen holder",
+            "rect": [
+                463,
+                577,
+                550,
+                721
+            ]
+        },
+        {
+            "name": "Drawer 1",
+            "rect": [
+                29,
+                910,
+                392,
+                995
+            ]
+        },
+        {
+            "name": "Drawer 2",
+            "rect": [
+                421,
+                909,
+                718,
+                996
+            ]
+        },
+        {
+            "name": "Drawer 3",
+            "rect": [
+                745,
+                911,
+                1108,
+                998
+            ]
+        },
+        {
+            "name": "Drawer 4",
+            "rect": [
+                1138,
+                915,
+                1487,
+                999
+            ]
+        },
+        {
+            "name": "Speaker 1",
+            "rect": [
+                913,
+                551,
+                985,
+                686
+            ]
+        },
+        {
+            "name": "Chessboard",
+            "polygon": [
+                [
+                    89,
+                    787
+                ],
+                [
+                    88,
+                    824
+                ],
+                [
+                    316,
+                    878
+                ],
+                [
+                    537,
+                    788
+                ],
+                [
+                    537,
+                    759
+                ],
+                [
+                    336,
+                    704
+                ]
+            ]
+        },
+        {
+            "name": "Document",
+            "polygon": [
+                [
+                    679,
+                    747
+                ],
+                [
+                    663,
+                    846
+                ],
+                [
+                    918,
+                    843
+                ],
+                [
+                    883,
+                    745
+                ]
+            ]
+        },
+        {
+            "name": "Sealed letter",
+            "polygon": [
+                [
+                    964,
+                    799
+                ],
+                [
+                    1008,
+                    839
+                ],
+                [
+                    1144,
+                    819
+                ],
+                [
+                    1096,
+                    785
+                ]
+            ]
+        },
+        {
+            "name": "Mouse",
+            "rect": [
+                890,
+                710,
+                950,
+                752
+            ]
+        },
+        {
+            "name": "Locked chest",
+            "polygon": [
+                [
+                    1186,
+                    849
+                ],
+                [
+                    1188,
+                    782
+                ],
+                [
+                    1203,
+                    765
+                ],
+                [
+                    1227,
+                    755
+                ],
+                [
+                    1369,
+                    784
+                ],
+                [
+                    1376,
+                    812
+                ],
+                [
+                    1373,
+                    852
+                ],
+                [
+                    1339,
+                    878
+                ],
+                [
+                    1268,
+                    867
+                ]
+            ]
+        },
+        {
+            "name": "Abacus",
+            "polygon": [
+                [
+                    1276,
+                    618
+                ],
+                [
+                    1496,
+                    648
+                ],
+                [
+                    1427,
+                    795
+                ],
+                [
+                    1212,
+                    756
+                ],
+                [
+                    1208,
+                    733
+                ]
+            ]
+        },
+        {
+            "name": "Lectern 2",
+            "polygon": [
+                [
+                    1298,
+                    381
+                ],
+                [
+                    1254,
+                    547
+                ],
+                [
+                    1390,
+                    562
+                ],
+                [
+                    1427,
+                    382
+                ]
+            ]
+        },
+        {
+            "name": "Lectern 1",
+            "polygon": [
+                [
+                    1177,
+                    378
+                ],
+                [
+                    1282,
+                    381
+                ],
+                [
+                    1240,
+                    547
+                ],
+                [
+                    1129,
+                    534
+                ]
+            ]
+        },
+        {
+            "name": "Lamp",
+            "rect": [
+                737,
+                9,
+                907,
+                118
+            ]
+        },
+        {
+            "name": "Stereo 1",
+            "polygon": [
+                [
+                    998,
+                    561
+                ],
+                [
+                    998,
+                    605
+                ],
+                [
+                    1129,
+                    618
+                ],
+                [
+                    1160,
+                    604
+                ],
+                [
+                    1162,
+                    559
+                ],
+                [
+                    1046,
+                    552
+                ]
+            ]
+        },
+        {
+            "name": "Stereo 2",
+            "polygon": [
+                [
+                    998,
+                    609
+                ],
+                [
+                    997,
+                    673
+                ],
+                [
+                    1129,
+                    693
+                ],
+                [
+                    1158,
+                    684
+                ],
+                [
+                    1159,
+                    614
+                ],
+                [
+                    1127,
+                    622
+                ]
+            ]
+        },
+        {
+            "name": "Painting",
+            "rect": [
+                1249,
+                115,
+                1441,
+                358
+            ]
+        },
+        {
+            "name": "Keyboard",
+            "polygon": [
+                [
+                    569,
+                    679
+                ],
+                [
+                    550,
+                    730
+                ],
+                [
+                    904,
+                    733
+                ],
+                [
+                    885,
+                    682
+                ]
+            ]
+        },
+        {
+            "name": "Speaker 2",
+            "rect": [
+                1161,
+                559,
+                1245,
+                695
+            ]
+        },
+        {
+            "name": "Closed box",
+            "polygon": [
+                [
+                    111,
+                    680
+                ],
+                [
+                    108,
+                    759
+                ],
+                [
+                    235,
+                    758
+                ],
+                [
+                    306,
+                    720
+                ],
+                [
+                    304,
+                    643
+                ],
+                [
+                    203,
+                    641
+                ]
+            ]
+        },
+        {
+            "name": "Desk",
+            "rect": [
+                5,
+                629,
+                1531,
+                877
+            ]
+        },
+        {
+            "name": "Window",
+            "polygon": [
+                [
+                    430,
+                    628
+                ],
+                [
+                    432,
+                    347
+                ],
+                [
+                    438,
+                    257
+                ],
+                [
+                    497,
+                    141
+                ],
+                [
+                    584,
+                    63
+                ],
+                [
+                    698,
+                    17
+                ],
+                [
+                    844,
+                    10
+                ],
+                [
+                    975,
+                    45
+                ],
+                [
+                    1066,
+                    132
+                ],
+                [
+                    1123,
+                    233
+                ],
+                [
+                    1138,
+                    314
+                ],
+                [
+                    1131,
+                    628
+                ]
+            ]
+        }
+    ],
+    "commands": {
+        "linux": {
+            "Bust": {
+                "command": "gnome-terminal",
+                "tooltip": "Terminal"
+            },
+            "Cup": {
+                "command": "telegram-desktop",
+                "tooltip": "Telegram"
+            },
+            "Orrery": {
+                "command": "gnome-control-center",
+                "tooltip": "Settings"
+            },
+            "Small chest": {
+                "command": "virtualbox",
+                "tooltip": "VirtualBox"
+            },
+            "Screen": {
+                "command": "firefox",
+                "tooltip": "Firefox"
+            },
+            "Astrolabe": {
+                "command": "/snap/bin/code",
+                "tooltip": "Visual Studio Code"
+            },
+            "Pen holder": {
+                "command": "/usr/bin/typora",
+                "tooltip": "Typora"
+            },
+            "Drawer 1": {
+                "command": "/usr/bin/gnome-disks",
+                "tooltip": "Disks"
+            },
+            "Drawer 2": {
+                "command": "nemo ~/Documentos",
+                "tooltip": "Documents"
+            },
+            "Drawer 3": {
+                "command": "nemo ~/Imágenes",
+                "tooltip": "Pictures"
+            },
+            "Drawer 4": {
+                "command": "nemo ~/Descargas",
+                "tooltip": "Downloads"
+            },
+            "Speaker 1": {
+                "command": "gnome-control-center sound",
+                "tooltip": "Sound config"
+            },
+            "Chessboard": {
+                "command": "/usr/bin/steam",
+                "tooltip": "Steam"
+            },
+            "Document": {
+                "command": "libreoffice --writer",
+                "tooltip": "Writer"
+            },
+            "Sealed letter": {
+                "command": "",
+                "tooltip": ""
+            },
+            "Mouse": {
+                "command": "",
+                "tooltip": ""
+            },
+            "Locked chest": {
+                "command": "keepassxc",
+                "tooltip": "KeePassXC"
+            },
+            "Abacus": {
+                "command": "libreoffice --calc",
+                "tooltip": "Calc"
+            },
+            "Lectern 2": {
+                "command": "drawio",
+                "tooltip": "Draw.io"
+            },
+            "Lectern 1": {
+                "command": "/usr/bin/freeplane",
+                "tooltip": "Freeplane"
+            },
+            "Lamp": {
+                "command": "",
+                "tooltip": ""
+            },
+            "Stereo 1": {
+                "command": "vlc",
+                "tooltip": "VLC"
+            },
+            "Stereo 2": {
+                "command": "/usr/bin/lmms",
+                "tooltip": "LMMS"
+            },
+            "Painting": {
+                "command": "/usr/bin/gimp",
+                "tooltip": "GIMP"
+            },
+            "Keyboard": {
+                "command": "subl",
+                "tooltip": "Sublime Text"
+            },
+            "Speaker 2": {
+                "command": "gnome-control-center sound",
+                "tooltip": "Sound config"
+            },
+            "Closed box": {
+                "command": "/usr/bin/veracrypt",
+                "tooltip": "VeraCrypt"
+            },
+            "Desk": {
+                "command": "nemo ~/Escritorio",
+                "tooltip": "Desktop folder"
+            },
+            "Window": {
+                "command": "quit",
+                "tooltip": ""
+            }
+        },
+        "windows": {
+            "Arch": {
+                "command": "quit",
+                "tooltip": "Quit"
+            },
+            "Landscape": {
+                "command": "start firefox",
+                "tooltip": "Firefox"
+            },
+            "Screen": {
+                "command": "start firefox",
+                "tooltip": "Firefox"
+            },
+            "Bust": {
+                "command": "wt",
+                "tooltip": "Windows Terminal"
+            },
+            "Painting": {
+                "command": "start gimp",
+                "tooltip": "GIMP"
+            },
+            "Chessboard": {
+                "command": "start steam://open/games",
+                "tooltip": "Steam"
+            },
+            "Stereo": {
+                "command": "start vlc",
+                "tooltip": "VLC"
+            },
+            "R Speaker": {
+                "command": "ms-settings:sound",
+                "tooltip": "Sound config"
+            },
+            "L Speaker": {
+                "command": "ms-settings:sound",
+                "tooltip": "Sound config"
+            },
+            "Lectern": {
+                "command": "drawio",
+                "tooltip": "Draw.io"
+            },
+            "Orrery": {
+                "command": "ms-settings:",
+                "tooltip": "Settings"
+            },
+            "Astrolabe": {
+                "command": "code",
+                "tooltip": "Visual Studio Code"
+            },
+            "Keyboard": {
+                "command": "subl",
+                "tooltip": "Sublime Text"
+            },
+            "Document": {
+                "command": "start winword",
+                "tooltip": "Word"
+            },
+            "Cup": {
+                "command": "start telegram",
+                "tooltip": "Telegram"
+            },
+            "Sealed letter": {
+                "command": "start telegram",
+                "tooltip": "Telegram"
+            },
+            "Abacus": {
+                "command": "start excel",
+                "tooltip": "Excel"
+            },
+            "Pen holder": {
+                "command": "start typora",
+                "tooltip": "Typora"
+            },
+            "Closed box": {
+                "command": "start virtualbox",
+                "tooltip": "VirtualBox"
+            },
+            "Small chest": {
+                "command": "start keepassxc",
+                "tooltip": "KeePassXC"
+            },
+            "Drawer 1": {
+                "command": "diskmgmt.msc",
+                "tooltip": "Disk Management"
+            },
+            "Drawer 2": {
+                "command": "explorer Documents",
+                "tooltip": "Documents"
+            },
+            "Drawer 3": {
+                "command": "explorer Pictures",
+                "tooltip": "Pictures"
+            },
+            "Drawer 4": {
+                "command": "explorer Downloads",
+                "tooltip": "Downloads"
+            },
+            "Desk": {
+                "command": "explorer Desktop",
+                "tooltip": "Desktop folder"
+            },
+            "Locked chest": {
+                "command": "start veracrypt",
+                "tooltip": "VeraCrypt"
+            },
+            "Stereo 2": {
+                "command": "start lmms",
+                "tooltip": "LMMS"
+            },
+            "Lectern 1": {
+                "command": "start freeplane",
+                "tooltip": "Freeplane"
+            }
+        }
+    }
+}
