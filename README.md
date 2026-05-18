@@ -149,14 +149,20 @@ Desktop mode (`--desktop`) requires X11 (Linux only). Windowed and maximized mod
 To launch Image Desktop automatically on login (behind all windows), run from the project directory:
 
 ```bash
-mkdir -p ~/.config/autostart
-cat > ~/.config/autostart/image-desktop.desktop << EOF
+# Create the folder if it doesn't exist
+sudo mkdir -p ~/.config/autostart
+
+# Write the file using sudo + tee; use $(pwd) so paths expand to the current directory
+sudo tee ~/.config/autostart/image-desktop.desktop > /dev/null <<EOF
 [Desktop Entry]
 Type=Application
 Name=Image Desktop
-Exec=$PWD/.venv/bin/python3 $PWD/image_desktop.py --desktop $PWD/img/renancentist_theme_modern1.png
+Exec=$(pwd)/.venv/bin/python3 $(pwd)/image_desktop.py --desktop $(pwd)/img/renancentist_theme_modern1.png
 X-GNOME-Autostart-enabled=true
 EOF
+
+# Verify the file content
+cat ~/.config/autostart/image-desktop.desktop
 ```
 
 To disable, delete the file:
