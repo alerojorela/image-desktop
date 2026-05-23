@@ -5,6 +5,7 @@ Image Desktop — a photo-based launcher with visual region editor.
 Usage:
     python3 image_desktop.py <image>
     python3 image_desktop.py --desktop <image>
+    python3 image_desktop.py --shutdown <image>
 
 F2        — toggle editor mode
 F11       — toggle maximized / windowed
@@ -235,13 +236,14 @@ def _point_dist(a: QPoint, b: QPoint) -> float:
 class ImageDesktop(QMainWindow):
 
     def __init__(self, image_path: str, desktop_mode: bool = False,
-                 maximized_mode: bool = False):
+                 maximized_mode: bool = False, shutdown_mode: bool = False):
         """Initialize the launcher: load config, set up editor state, build UI."""
         super().__init__()
         self.image_path = os.path.abspath(image_path)
         self.config_path = os.path.splitext(self.image_path)[0] + ".json"
         self.desktop_mode = desktop_mode
         self.maximized_mode = maximized_mode
+        self.shutdown_mode = shutdown_mode
 
         # Editor state
         self.editor_mode = False
@@ -1054,11 +1056,30 @@ class ImageDesktop(QMainWindow):
                 self.confirm_quit()
 
     def confirm_quit(self):
+        if self.shutdown_mode:
+            reply = QMessageBox.question(
+                self, "Shutdown", "Shut down the computer?",
+                QMessageBox.Yes | QMessageBox.No)
+            if reply == QMessageBox.Yes:
+                self._do_shutdown()
+                QApplication.quit()
+            return
         reply = QMessageBox.question(
             self, "Quit", "Quit Image Desktop?",
             QMessageBox.Yes | QMessageBox.No)
         if reply == QMessageBox.Yes:
             QApplication.quit()
+
+    def _do_shutdown(self):
+        """Execute a system shutdown."""
+        platform = self._detect_platform()
+        if platform == "windows":
+            subprocess.Popen(["shutdown", "/s", "/t", "0"])
+        elif platform == "macos":
+            subprocess.Popen(["osascript", "-e",
+                              'tell app "System Events" to shut down'])
+        else:
+            subprocess.Popen(["systemctl", "poweroff"])
 
     def reload_config(self):
         """Reload the JSON config file and rebuild the UI from scratch."""
@@ -1091,9 +1112,10 @@ def _ensure_config(image_path):
 
 def main():
     """Parse command-line arguments, create the application window, and run the event loop."""
-    flags = {"--desktop", "--maximized"}
+    flags = {"--desktop", "--maximized", "--shutdown"}
     desktop_mode = "--desktop" in sys.argv
     maximized_mode = "--maximized" in sys.argv
+    shutdown_mode = "--shutdown" in sys.argv
     args = [a for a in sys.argv[1:] if a not in flags]
 
     if not args:
@@ -1126,7 +1148,8 @@ def main():
         print("DESKTOP MODE active. Ctrl+Q or right click → Quit.")
 
     app = QApplication(sys.argv)
-    window = ImageDesktop(image_path, desktop_mode, maximized_mode)
+    window = ImageDesktop(image_path, desktop_mode, maximized_mode,
+                          shutdown_mode)
     if auto_editor:
         window.toggle_editor()
     if maximized_mode:

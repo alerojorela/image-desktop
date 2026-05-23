@@ -1,6 +1,6 @@
 # Image Desktop
 
-A photo-based application launcher. Click on objects in a photograph to launch programs. The desktop is no longer a metaphor: it is your space.
+A photo-based application launcher. Click on objects in a photograph to launch programs.
 
 ![Renaissance study theme](img/renancentist_theme_modern1.png)
 
@@ -144,7 +144,7 @@ pip install PyQt5
 
 Desktop mode (`--desktop`) requires X11 (Linux only). Windowed and maximized modes work on all platforms.
 
-## Autostart as desktop wallpaper
+## Autostart as desktop wallpaper (linux)
 
 To launch Image Desktop automatically on login (behind all windows), run from the project directory:
 
@@ -157,7 +157,7 @@ sudo tee ~/.config/autostart/image-desktop.desktop > /dev/null <<EOF
 [Desktop Entry]
 Type=Application
 Name=Image Desktop
-Exec=$(pwd)/.venv/bin/python3 $(pwd)/image_desktop.py --desktop $(pwd)/img/renancentist_theme_modern1.png
+Exec=$(pwd)/.venv/bin/python3 $(pwd)/image_desktop.py --desktop --shutdown $(pwd)/img/renancentist_theme_modern1.png
 X-GNOME-Autostart-enabled=true
 EOF
 
